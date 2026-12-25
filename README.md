@@ -1,2 +1,2 @@
 # app-ads.txt
-chplay-android-panda-go-voice-and-tap-app-ads.txt
+google.com, pub-7805026243837087, DIRECT, f08c47fec0942fa0
